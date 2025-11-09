@@ -1,0 +1,1 @@
+# Placeholder file for mcp_server_mock.py

@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+sqlalchemy
+mysqlclient
+grpcio
+grpcio-tools
+sentence-transformers
+faiss-cpu
+numpy
+PyJWT
+prometheus-client
+yfinance
+requests
